@@ -8,8 +8,13 @@ def somar(v1,v2):
 def mult(v1,v2):
     return v1*v2
 
+def div(v1,v2):
+    return v1/v2
+
 soma = somar(a,b)
-multiplicar = mult(v1,v2)
+multiplicar = mult(a,b)
+divisao = div(a,b)
 print(soma)
 print(multiplicar)
+print(divisao)
 #teste
